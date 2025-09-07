@@ -5,11 +5,11 @@
 import logging
 from typing import Dict, Any, Optional, List
 from .cache_service import CacheService
-from repositories.system_config_repo import SystemConfigRepository
-from repositories.path_config_repo import PathConfigRepository
-from repositories.monitor_config_repo import MonitorConfigRepository
-from repositories.ffmpeg_config_repo import FFmpegConfigRepository
-from repositories.youtube_config_repo import YouTubeConfigRepository
+from ..repositories.system_config_repo import SystemConfigRepository
+from ..repositories.path_config_repo import PathConfigRepository
+from ..repositories.monitor_config_repo import MonitorConfigRepository
+from ..repositories.ffmpeg_config_repo import FFmpegConfigRepository
+from ..repositories.youtube_config_repo import YouTubeConfigRepository
 
 log = logging.getLogger(__name__)
 

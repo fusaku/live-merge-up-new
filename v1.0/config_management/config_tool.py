@@ -16,9 +16,9 @@ from datetime import datetime
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 try:
-    from config_manager import get_config_manager
-    from db_connection import check_environment, test_connection
-    from services.config_service import ConfigService
+    from .config_manager import get_config_manager
+    from ...db_connection import check_environment, test_connection
+    from .services.config_service import ConfigService
 except ImportError as e:
     print(f"导入失败: {e}")
     print("请确保所有依赖模块都在正确位置")

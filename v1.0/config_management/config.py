@@ -5,7 +5,7 @@
 from pathlib import Path
 import inspect
 from datetime import datetime
-from config_manager import get_config_manager
+from .config_manager import get_config_manager
 
 def log(msg):
     frame = inspect.currentframe().f_back
@@ -195,7 +195,7 @@ def validate_config():
 def reload_config():
     """重新加载配置"""
     try:
-        from config_mapper import get_config_manager
+        from config_manager import get_config_manager
         manager = get_config_manager()
         manager.refresh_cache()
         log("配置重新加载完成")

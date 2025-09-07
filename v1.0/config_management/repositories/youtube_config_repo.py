@@ -3,7 +3,7 @@
 YouTube配置仓库
 """
 from .base_repository import BaseRepository
-from utils.type_converter import TypeConverter
+from ..utils.type_converter import TypeConverter
 from typing import List, Dict, Any, Optional
 
 class YouTubeConfigRepository(BaseRepository):

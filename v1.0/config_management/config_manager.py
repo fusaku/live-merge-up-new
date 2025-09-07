@@ -5,7 +5,7 @@
 import logging
 import threading
 from typing import Dict, Any, Optional
-from services.config_service import ConfigService
+from .services.config_service import ConfigService
 
 log = logging.getLogger(__name__)
 

@@ -4,13 +4,13 @@
 """
 from abc import ABC, abstractmethod
 from typing import List, Dict, Any, Optional
-from utils.db_helper import DatabaseHelper
+from ..utils.db_helper import DatabaseHelper
 
 class BaseRepository(ABC):
     """基础仓库类"""
     
     def __init__(self):
-        self.db = DatabaseHelper()
+        self.db = DatabaseHelper
     
     @abstractmethod
     def find_all(self) -> List[Dict[str, Any]]:
